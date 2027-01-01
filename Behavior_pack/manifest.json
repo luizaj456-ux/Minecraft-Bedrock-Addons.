@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Meu Add-on - Comportamento",
+    "description": "Base de comportamento",
+    "uuid": "6ab6b022-8299-418f-a9e8-e0e492d16c8a",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "4c94ac37-0e72-486c-9e80-7aedd5c5d63d",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "bb3cc727-6b43-470b-8a66-57657b8f1796",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
