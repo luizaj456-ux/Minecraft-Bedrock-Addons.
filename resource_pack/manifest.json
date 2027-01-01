@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Meu Add-on - Recursos",
+    "description": "Base de recursos",
+    "uuid": "bb3cc727-6b43-470b-8a66-57657b8f1796",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "99aef4b8-161c-4fb5-9599-cb34be20411f",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
